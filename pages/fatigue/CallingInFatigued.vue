@@ -10,7 +10,7 @@
     <div class="rounded-lg bg-gray-50 dark:bg-gray-900 px-5 py-6 sm:px-6">
       <div class="flex items-center justify-center">
         <UButton
-          to="https://fdx.alpa.org/Committees/Fatigue-Risk-Management-Committee"
+          to="https://fdx.alpa.org/Portals/7/Documents/Committees/fatigue/website-docs/fdx-mec-carma-checklist-2025.pdf"
           target="_blank"
           color="indigo"
           variant="outline"
