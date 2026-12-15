@@ -17,6 +17,7 @@
             <div class="mt-10 flex items-center justify-center gap-x-6">
               <UButton label="Duty Limits" class="result execute rounded-md bg-red-600 dark:bg-red-600 px-3 py-2 text-sm font-semibold text-white dark:text-white shadow-sm hover:bg-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600" to="/dutyLimits" />
               <UButton label="Fatigue" class="result execute rounded-md bg-red-600 dark:bg-red-600 px-3 py-2 text-sm font-semibold text-white dark:text-white shadow-sm hover:bg-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600" to="/fatigue" />
+              <UButton label="Required Rest" class="result execute rounded-md bg-red-600 dark:bg-red-600 px-3 py-2 text-sm font-semibold text-white dark:text-white shadow-sm hover:bg-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600" to="/RestRecover" />
             </div>
             <TextSequencer v-slot="{ activeContent }" v-auto-animate linear :interval="1000" :content="schedulingCommitteeFunctions">
               <div :key="activeContent" class="mt-4 flex items-center justify-center gap-x-6">
