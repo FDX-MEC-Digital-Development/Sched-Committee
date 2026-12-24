@@ -85,34 +85,12 @@ https://gentle-grass-0608be90f-38.eastus2.5.azurestaticapps.net/
 
 ## Mobile Application
 
-This project includes native mobile app capabilities using Capacitor. This capability is unused, as we decided to build a Progressive Web App (PWA) instead to leverage the compatibility and performance benefits of web technologies. However, the mobile app can be built and run for testing purposes or for future use.
-
-### Building for Mobile
-
-1. **Generate static files and sync with native projects**:
-   ```bash
-   npm run sync
-   ```
-   This is equivalent to running:
-   ```bash
-   npm run generate  # Build static files
-   npx cap sync      # Sync with native projects
-   ```
-
-2. **Run on iOS Simulator** (macOS only):
-   ```bash
-   npx cap run ios
-   ```
-
-3. **Run on Android Emulator**:
-   ```bash
-   npx cap run android
-   ```
+The app is distributed as a Progressive Web App (PWA) rather than a native app; see the installation steps above.
 
 ## Technology Stack
 
 ### Core Framework
-- **[Nuxt.js 3](https://nuxt.com/)** - Vue.js framework for production-ready applications
+- **[Nuxt.js 4](https://nuxt.com/)** - Vue.js framework for production-ready applications
 - **[Vue.js 3](https://vuejs.org/)** - Progressive JavaScript framework
 - **[TypeScript](https://www.typescriptlang.org/)** - Type-safe JavaScript for better development experience
 
@@ -122,7 +100,6 @@ This project includes native mobile app capabilities using Capacitor. This capab
 - **[Heroicons](https://heroicons.com/)** - Professional SVG icons
 
 ### Mobile & PWA
-- **[Capacitor](https://capacitorjs.com/)** - Cross-platform native mobile apps
 - **[Vite PWA](https://vite-pwa-org.netlify.app/)** - Progressive Web App capabilities
 
 ### Development Tools
