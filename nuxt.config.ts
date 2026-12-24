@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  compatibilityDate: '2025-07-15',
   app: {
     // baseURL: process.env.NITRO_PRESET ? '/Sched-Committee/' : undefined, // this is for github pages
     pageTransition: { name: 'page', mode: 'out-in' },
@@ -37,9 +38,7 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   modules: [
     // Simple usage
-    '@nuxtjs/eslint-module',
     // '@nuxtjs/tailwindcss', // nuxtUI already has tailwind and color mode
-    'nuxt-icon',
     'nuxt-headlessui',
     // '@nuxtjs/ionic',
     '@vite-pwa/nuxt',
@@ -48,15 +47,21 @@ export default defineNuxtConfig({
     '@hypernym/nuxt-anime',
     '@formkit/auto-animate/nuxt',
   ],
-  eslint: {
-    /* module options */
+  icon: {
+    // bundle the icons we use so they never depend on the server function or the Iconify API
+    clientBundle: {
+      scan: true,
+      // Nuxt UI component defaults, which the scan can't see
+      icons: ['heroicons:chevron-down-20-solid', 'heroicons:check-20-solid', 'heroicons:arrow-path-20-solid', 'heroicons:magnifying-glass-20-solid', 'heroicons:x-mark-20-solid'],
+      sizeLimitKb: 512,
+    },
   },
   headlessui: {
     prefix: 'Headless',
   },
   pwa: {
     registerType: 'autoUpdate',
-    includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
+    includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
     manifest: {
       name: 'FDX ALPA Scheduling Committee',
       short_name: 'Scheduling Committee',
@@ -87,7 +92,7 @@ export default defineNuxtConfig({
         },
       ],
     },
-    workbox: {
+    generateSW: {
       globPatterns: ['**/*.{js,css,html,png,svg,ico}'],
     },
     client: { installPrompt: true },
